@@ -1,8 +1,8 @@
 pkgbase = python-repo2md
-	pkgdesc = CLI tool to gather repo content into a single Markdown file for LLMs
-	pkgver = 0.1.2
+	pkgdesc = CLI tool to compile repository content into a single Markdown file for LLMs
+	pkgver = 0.2.0
 	pkgrel = 1
-	url = https://github.com/Sapo534/repo2md
+	url = https://github.com/Sapo534/Repo2MD
 	arch = any
 	license = MIT
 	makedepends = python-build
@@ -12,9 +12,8 @@ pkgbase = python-repo2md
 	depends = python
 	depends = python-questionary
 	depends = python-pathspec
-	source = repo2md.py
-	source = pyproject.toml
-	sha256sums = 9594c36283cdbf52917efc1a141feb93a208b59bd33893eef3df524cd96a4259
-	sha256sums = 5823bf231c44814dc59dfd3c6d7f85a0088a3e61f22a3b08b5c1fc5b305c7891
+	depends = python-tiktoken
+	source = python-repo2md-0.2.0.tar.gz::https://github.com/Sapo534/Repo2MD/archive/refs/tags/v0.2.0.tar.gz
+	sha256sums = SKIP
 
 pkgname = python-repo2md

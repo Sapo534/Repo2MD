@@ -8,19 +8,23 @@ ENV/
 build/
 dist/
 *.egg-info/
+.pytest_cache/
+.ruff_cache/
 
-# Repo2MD Output
+# Repo2MD output
 repo_content.md
-*.md
-!README.md
+
+# Build artifacts
+*.whl
+*.tar.gz
+*.rpm
+*.deb
+*.pkg.tar.zst
+pkg/
+
+# Local vendored AUR packaging (not part of this project)
+python-questionary/
 
 # IDEs
 .vscode/
 .idea/
-
-# Build artifacts
-pkg/
-src/
-*.pkg.tar.zst
-*.deb
-*.rpm
